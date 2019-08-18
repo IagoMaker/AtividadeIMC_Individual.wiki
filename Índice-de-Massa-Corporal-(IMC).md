@@ -1,4 +1,4 @@
-## Índice de Massa Corporal (IMC)
+## Boas vindas
 Seja bem vindo ao programa de cálculo de Índice de Massa Corporal (IMC), através do peso e da altura é possível  realizar o cálculo do IMC e com base no resultado deste cálculo, verificar se o indivíduo está muito abaixo do peso, abaixo do peso normal, com o peso dentro do normal, acima do peso normal ou, muito acima do peso.
 
 Foram consideradas as seguintes condições:
@@ -9,5 +9,5 @@ Foram consideradas as seguintes condições:
 - Se o IMC é maior que 30.0, o indivíduo está muito acima do peso.
 
 ## Linguagem de programação
-O programa foi desenvolvido, utilizando linguagem de programação Python na versão 3.7.4
+O programa foi desenvolvido utilizando linguagem de programação Python na versão 3.7.4
 
